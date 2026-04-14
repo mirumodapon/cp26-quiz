@@ -54,6 +54,7 @@ definePageMeta({
         <NuxtLink
           class="not-prose text-white px-4 py-2 rounded bg-cp-green shadow hover:shadow-lg"
           :to="`https://blog.coscup.org/2026/02/lead-trend-coscup-2026-early-bird-cfp.html#${t('early_bird_cfp.anchor')}`"
+          target="_blank"
         >
           {{ t('early_bird_cfp.link_text') }}
         </NuxtLink>
@@ -70,6 +71,7 @@ definePageMeta({
         <NuxtLink
           class="not-prose text-white px-4 py-2 rounded bg-cp-green shadow hover:shadow-lg"
           :to="`https://blog.coscup.org/2026/02/coscup-2026-call-for-participation.html#${t('call_for_participation.anchor')}`"
+          target="_blank"
         >
           {{ t('call_for_participation.link_text') }}
         </NuxtLink>
@@ -83,7 +85,10 @@ definePageMeta({
         {{ t('call_for_sponsor.desc') }}
       </p>
       <p>
-        <NuxtLink to="mailto:sponsorship@coscup.org">
+        <NuxtLink
+          to="mailto:sponsorship@coscup.org"
+          target="_blank"
+        >
           sponsorship@coscup.org
         </NuxtLink>
       </p>
